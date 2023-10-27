@@ -23,7 +23,25 @@
 
 ## config 파일 관리
 
-만약, 업데이트 할 일이 있으면, 팀원들에게 공유 후 업데이트 완료되었다고 알리자.
+**최초 clone 하는 경우**
+- `git clone https://github.com/team-moabam/moabam-BE.git`
+- `git submodule init`
+- `git submodule update`
 
-- `git submodule add https://github.com/team-moabam/config.git src/main/resources/config`
-- `git submodule update -remote`
+**config 파일 업데이트 된 경우**
+- `git submodule update --merge --remote`
+
+**주의사항**
+- 평상시
+  - config 파일은 커밋 체크에서 무조건 빼자. (수정한 본인이 아니면)
+  - 혹시 까먹고 커밋을 했다면, 어차피 PR 못하게 버튼 사라지니까 취소하고 그 커밋 삭제해야함
+
+- 반드시 바뀐 config를 적용해야 하는 상황 (예시, s3 버킷 주소 변경)
+  - config 수정한 사람이 빠르게 dev에 push 해주기
+  - feat에서 작업중인 사람은 feat 전부 stash에 넣고, dev를 pull 받고 feat에 merge 시키고 pop stash
+
+
+ex) 예시상황
+
+A가 config 파일 수정했슴
+- 모든 팀원은 `git submodule update --merge --remote` 하기
