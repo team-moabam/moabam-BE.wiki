@@ -26,4 +26,4 @@
 만약, 업데이트 할 일이 있으면, 팀원들에게 공유 후 업데이트 완료되었다고 알리자.
 
 - `git submodule add https://github.com/team-moabam/config.git src/main/resources/config`
-- `git submodule update —remote`
+- `git submodule update --remote`
