@@ -4,7 +4,7 @@
 
 1. Settings -> Editor -> Code Style -> 점 3개 -> import style -> import scheme -> IntelliJ code style XML -> 여기에서 프로젝트 경로 /config/naver-intellij-formatter-custom.xml 선택
 
-2. ettings -> Tools -> Actions on Save -> Reformat code 체크
+2. Settings -> Tools -> Actions on Save -> Reformat code 체크
    - 이슈 : 저장해도 리포맷 안되는 경우 있음. 그럴때는 빈줄에 엔터 한번 치고 저장하고 지우고 다시 저장하면 먹힘
 
 3. Settings -> Plugins -> Marketplace에서 CheckStyle-Idea 설치 
@@ -22,6 +22,8 @@
 <br>
 
 ## config 파일 관리
+
+만약, 업데이트 할 일이 있으면, 팀원들에게 공유 후 업데이트 완료되었다고 알리자.
 
 - `git submodule add https://github.com/team-moabam/config.git src/main/resources/config`
 - `git submodule update —remote`
