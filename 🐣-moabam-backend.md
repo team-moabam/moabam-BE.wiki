@@ -2,13 +2,15 @@
 
 ## checkstyle
 
-1. Settings -> Editor -> Code Style -> 점 3개 -> import style -> import scheme -> IntelliJ code style XML -> 여기에서 프로젝트 경로 /config/naver-intellij-formatter-custom.xml 선택
+1. Settings → Editor → Code Style → 점 3개 → import style → import scheme → IntelliJ code style XML → 여기에서 프로젝트 경로 /config/naver-intellij-formatter-custom.xml 선택
 
-2. Settings -> Tools -> Actions on Save -> Reformat code 체크
+2. Settings → Tools → Actions on Save → Reformat code 체크
    - 이슈 : 저장해도 리포맷 안되는 경우 있음. 그럴때는 빈줄에 엔터 한번 치고 저장하고 지우고 다시 저장하면 먹힘
 
-3. Settings -> Plugins -> Marketplace에서 CheckStyle-Idea 설치 
-    - Settings -> Tools -> Checkstyle에서 Configuration File에 파란색 플러스 모양 클릭
+3. Settings → Editor → General → Auto Import → 가운데 2개 import fly 체크
+
+4. Settings → Plugins → Marketplace에서 CheckStyle-Idea 설치 
+    - Settings → Tools → Checkstyle에서 Configuration File에 파란색 플러스 모양 클릭
     - 이름 : naver-custom-checkstyle 입력하고 Use a Local File에서 프로젝트 경로/config/checkstyle/checkstyle.xml 클릭
     - Next 누르고 suppression value 밑에 빈칸 더블클릭하고 config/checkstyle/suppressions.xml 입력 이후 finsh
     - 생성된거 체크 눌러서 활성화시키고 Apply
