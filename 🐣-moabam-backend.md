@@ -2,7 +2,7 @@
 
 ## checkstyle
 
-1. Settings → Editor → Code Style → ...(점 3개) → import style → import scheme → IntelliJ code style XML → 프로젝트 경로 `/config/naver-intellij-formatter-custom.xml` 선택
+1. Settings → Editor → Code Style → ...(점 3개) 혹은 톱니바퀴 클릭 → import style → import scheme → `IntelliJ code style XML` → 프로젝트 경로 `/config/naver-intellij-formatter-custom.xml` 선택
 
 2. Settings → Tools → Actions on Save → Reformat code 체크
    - 이슈 : 저장해도 리포맷 안되는 경우
