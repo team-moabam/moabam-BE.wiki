@@ -8,7 +8,7 @@
    - 이슈 : 저장해도 리포맷 안되는 경우
    - 해결 : 빈 줄에 엔터 입력 -> 저장 -> 엔터 삭제 -> 저장
 
-3. Settings → Editor → General → Auto Import → import fly 체크
+3. Settings → Editor → General → Auto Import → Java -> Optimize imports on the fly 체크
 
 4. Settings → Plugins → Marketplace -> CheckStyle-Idea 설치 
     - Settings → Tools → Checkstyle -> Configuration File에 파란색 플러스 모양 클릭
