@@ -11,11 +11,8 @@
 3. Settings → Editor → General → Auto Import → Java -> Optimize imports on the fly 체크
 
 4. Settings → Plugins → Marketplace -> CheckStyle-Idea 설치 
-    - Settings → Tools → Checkstyle -> Configuration File에 파란색 플러스 모양 클릭
-    - 이름 : `naver-custom-checkstyle` 입력하고 Use a Local File에서 프로젝트 경로 `/config/checkstyle/checkstyle.xml` 클릭
-    - Next 클릭 -> suppression value 밑에 빈칸 더블 클릭 -> `config/checkstyle/suppressions.xml` 입력 -> finish 클릭
-    - 생성된 것 체크(활성화) -> Apply 클릭
-    - 좌측 중, 하단 연필 모양 클릭 시, 설정한 chechkstyle에서 위배 확인 가능 또한 warning에 마우스 올릴 시 경고 원인 확인 가능
+    - Settings → Tools → Checkstyle -> Configuration File -> 플러스 모양 클릭 -> 이름 : `naver-custom-checkstyle` 입력 -> Use a Local Checkstyle File -> `/config/checkstyle/checkstyle.xml` -> Next 클릭 -> suppressionFile의 Value 빈칸 클릭 -> `config/checkstyle/suppressions.xml` 입력 -> finish 클릭 -> 생성된 것 체크(활성화) -> Apply 클릭
+    - 좌측 하단 연필 모양 클릭 시, 설정한 `chechkstyle`에서 위배 확인 가능 또한 `warning`에 마우스 올릴 시 경고 원인 확인 가능
 
 **주의할 점**
 - 위 과정을 따르면 저장 시, 대부분 컨벤션에 맞게 수정 가능. 단, Enum.java 밑 공백은 미적용. 즉, 직접 수정해야 한다.
